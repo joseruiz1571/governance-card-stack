@@ -1,0 +1,38 @@
+{
+  "name": "says-who-film",
+  "version": "1.0.0",
+  "description": "Says who? \u2014 a 60-second film about governance-card-stack, built with Remotion",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@remotion/cli": "4.0.548",
+    "@remotion/fonts": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.548",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render SaysWho out/says-who.mp4 --codec=h264 --crf=16 --jpeg-quality=100",
+    "still": "remotion still SaysWho out/still.png",
+    "lint": "eslint src && tsc --noEmit",
+    "upgrade": "remotion upgrade"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}
